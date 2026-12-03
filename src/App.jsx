@@ -1,5 +1,4 @@
 import { Container, Title, NavBarContainer, TitleContainer, ContentContainer, NavWrap, ReviewsContainer, ReviewsTitle, ReviewsWrap, QuoteHeader, } from './App.styles'
-import './App.css';
 import React, { useState } from 'react';
 import NavButtons from './NavButtons';
 import Reviews from './Reviews'
