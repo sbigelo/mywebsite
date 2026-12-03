@@ -26,7 +26,7 @@ const App = () => {
     {review: 'My grass look great since we did the aeration and seeding! I gave your number to my neighbor',
     name: 'Jessica H'},
     {review: 'My trees and shrubs never looked better. The curbside appeal of my home has dramatically improved which increases the value of my home, should I ever consider selling.',
-    name: 'Jacob H'}
+    name: 'Paul H'}
   ]
 
   const handleClick = (i) => {
