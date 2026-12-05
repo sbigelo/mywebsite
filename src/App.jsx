@@ -2,6 +2,7 @@ import { Container, Title, NavBarContainer, TitleContainer, ContentContainer, Na
 import React, { useState } from 'react';
 import NavButtons from './NavButtons';
 import Reviews from './Reviews'
+import LawnCare from './LawnCare'
 
 
 
@@ -69,6 +70,7 @@ const App = () => {
 
   return (
 <>
+<LawnCare />
     <Container id="scroll-2">
       <NavBarContainer>
           <TitleContainer><Title>Sean's Lawn Care</Title></TitleContainer>
