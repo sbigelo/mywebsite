@@ -1,5 +1,7 @@
 import React from 'react';
+import { Routes, Route } from 'react-router-dom';
 import LawnCare from './LawnCare';
+import Home from './Home'
 
 const App = () => {
   // const [scrollLocation, setScrollLocation] = useState(window.scrollY)
@@ -34,7 +36,10 @@ const App = () => {
 
   return (
     <>
-      <LawnCare />
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/lawncare" element={<LawnCare />} />
+      </Routes>
     </>
   );
 };
