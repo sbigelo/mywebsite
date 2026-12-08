@@ -105,6 +105,8 @@ export const QuoteButton = styled.button`
 
   &:hover {
     cursor: pointer;
+    color: #055440;
+    background: white;
   }
 `;
 
