@@ -16,6 +16,7 @@ export const DropdownContent = styled.div`
   }
 
   p:hover {
-    background: beige;
+    color: white;
+    background: #055440;;
   }
 `;

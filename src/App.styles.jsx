@@ -12,7 +12,7 @@ export const Container = styled.div`
 
 export const Title = styled.h1`
   font-size: 25px;
-  color: forestgreen;
+  color: #055440;
   margin: 10px;
 `;
 
