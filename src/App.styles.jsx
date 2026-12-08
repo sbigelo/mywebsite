@@ -43,15 +43,15 @@ export const ButtonsContainer = styled.div`
 `;
 
 export const HomeContentContainer = styled.div`
-  padding-top: 300px;
+  padding: 250px 0 0 4rem;
   position: relative;
   background-image: url(${img});
   background-repeat: no-repeat;
-  height: 20rem;
+  height: 25rem;
   background-size: cover;
 
-  p{
-      color: white;
+  p {
+    color: white;
   }
 `;
 
@@ -98,4 +98,11 @@ export const QuoteButton = styled.button`
   background: #055440;
   border: none;
   color: white;
+  height: 2rem;
+  border-radius: 2rem;
+  width: 7rem;
+
+  &:hover {
+    cursor: pointer;
+  }
 `;

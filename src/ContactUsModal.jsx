@@ -21,7 +21,7 @@ const ContactUsModal = () => {
 
   return (
     <div>
-      <QuoteButton onClick={openModal}>Open Modal</QuoteButton>
+      <QuoteButton onClick={openModal}>Contact Us</QuoteButton>
 
       <dialog
         ref={dialogRef}
