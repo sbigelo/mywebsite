@@ -14,14 +14,10 @@ import {
 import Reviews from './Reviews';
 import DropdownMenus from './DropdownMenus';
 import LawnLogo from './LawnLogo.png'
+import ContactUsModal from './ContactUsModal'
 
 const LawnCare = () => {
   const [selectedNav, setSelectedNav] = useState('home');
-
-  // const cardHeaders = [
-  //   { title: 'Reviews', id: 'reviews' },
-  //   { title: 'F.A.Q.', id: 'faq' },
-  // ];
 
   const reviewHeaders = [
     {
@@ -41,11 +37,6 @@ const LawnCare = () => {
     },
   ];
 
-  // const handleClick = (i) => {
-  //   setSelectedBox(i);
-  //   scrollToDiv(i);
-  // };
-
   // const scrollToDiv = (i) => {
   //   const scrollDown = document.getElementById(`scroll-${i}`);
   //   scrollDown.scrollIntoView({
@@ -57,41 +48,30 @@ const LawnCare = () => {
     <>
       <NavBarContainer>
         <img src={LawnLogo} alt="lawn-logo" />
-          <Title onClick={() => setSelectedNav('home')}>Sean's Lawn Care</Title>
+        <Title onClick={() => setSelectedNav('home')}>Sean's Lawn Care</Title>
         <NavWrap>
-          <DropdownMenus selectedNav={selectedNav} setSelectedNav={setSelectedNav}/>
-          {/* {cardHeaders.map((header, i) => (
-              <NavButtons
-                key={Math.random()}
-                header={header.title}
-                id={header.id}
-                i={i}
-                selectedBox={selectedBox}
-                handleClick={handleClick}
-                scrollToDiv={scrollToDiv}
-              />
-            ))} */}
+          <DropdownMenus selectedNav={selectedNav} setSelectedNav={setSelectedNav} />
         </NavWrap>
       </NavBarContainer>
-      {selectedNav === "home" && <>
-         <Container id="scroll-2">
-        <HomeContentContainer>
-          <QuoteHeader id="scroll-1" style={{ marginTop: 0 }}>
-            Get your quote today!
-          </QuoteHeader>
-          <p>Sign up today and recieve a 35% discount!</p>
-        </HomeContentContainer>
-      </Container>
-      <ReviewsContainer id="scroll-0">
-        <ReviewsTitle>What people are saying</ReviewsTitle>
-        <ReviewsWrap>
-          {reviewHeaders.map((header, i) => (
-            <Reviews key={Math.random()} review={header.review} name={header.name} i={i} />
-          ))}
-        </ReviewsWrap>
-      </ReviewsContainer>
-      </>}
-   
+      {selectedNav === 'home' && (
+        <>
+          <Container>
+            <HomeContentContainer>
+              <QuoteHeader>Get your quote today!</QuoteHeader>
+              <p>Sign up now and recieve a 35% discount</p>
+              <ContactUsModal />
+            </HomeContentContainer>
+          </Container>
+          <ReviewsContainer id="scroll-0">
+            <ReviewsTitle>What people are saying</ReviewsTitle>
+            <ReviewsWrap>
+              {reviewHeaders.map((header, i) => (
+                <Reviews key={Math.random()} review={header.review} name={header.name} i={i} />
+              ))}
+            </ReviewsWrap>
+          </ReviewsContainer>
+        </>
+      )}
     </>
   );
 };

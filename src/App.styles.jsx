@@ -10,6 +10,7 @@ export const Title = styled.h1`
   font-size: 25px;
   color: #055440;
   margin: 10px;
+  align-content: center;
 
   &:hover {
     cursor: pointer;
@@ -48,6 +49,10 @@ export const HomeContentContainer = styled.div`
   background-repeat: no-repeat;
   height: 20rem;
   background-size: cover;
+
+  p{
+      color: white;
+  }
 `;
 
 export const NavWrap = styled.div`
@@ -86,5 +91,11 @@ export const ReviewName = styled.p`
 `;
 
 export const QuoteHeader = styled.h1`
+  color: white;
+`;
+
+export const QuoteButton = styled.button`
+  background: #055440;
+  border: none;
   color: white;
 `;
