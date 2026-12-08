@@ -6,16 +6,15 @@ const DropdownMenus = () => {
 
   return (
     <div>
-
-        <Dropdown
-          onMouseEnter={() => setIsHovered(true)}
-          onMouseLeave={() => setIsHovered(true)}
-        >
-          About
-        </Dropdown>
+      <Dropdown onMouseEnter={() => setIsHovered(true)} onMouseLeave={() => setIsHovered(false)}>
+        About
+      </Dropdown>
 
       {isHovered && (
-        <DropdownContent>
+        <DropdownContent
+          onMouseEnter={() => setIsHovered(true)}
+          onMouseLeave={() => setIsHovered(false)}
+        >
           <p>Our Story</p>
           <p>Mission</p>
         </DropdownContent>
