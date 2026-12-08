@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { Dropdown, DropdownContent } from './DropdownMenu.styled.jsx';
 
-const DropdownMenus = () => {
+const DropdownMenus = ({selectedNav, setSelectedNav}) => {
   const [isHovered, setIsHovered] = useState(false);
 
   return (
@@ -15,8 +15,8 @@ const DropdownMenus = () => {
           onMouseEnter={() => setIsHovered(true)}
           onMouseLeave={() => setIsHovered(false)}
         >
-          <p>Our Story</p>
-          <p>Mission</p>
+          <p onClick={() => setSelectedNav("our story")}>Our Story</p>
+          <p onClick={() => setSelectedNav("mission")}>Mission</p>
         </DropdownContent>
       )}
     </div>

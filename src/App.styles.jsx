@@ -4,10 +4,6 @@ import img from './LawnMowing.jpg';
 export const Container = styled.div`
   width: 100%;
   background: silver;
-  background-image: url(${img});
-  background-repeat: no-repeat;
-  height: 50rem;
-  background-size: cover;
 `;
 
 export const Title = styled.h1`
@@ -19,7 +15,6 @@ export const Title = styled.h1`
 export const NavBarContainer = styled.div`
   width: 100%;
   display: flex;
-//   justify-content: space-between;
   position: fixed;
   background: white;
   height: 50px;
@@ -47,11 +42,13 @@ export const ButtonsContainer = styled.div`
   }
 `;
 
-export const TitleContainer = styled.div``;
-
-export const ContentContainer = styled.div`
+export const HomeContentContainer = styled.div`
   padding-top: 300px;
   position: relative;
+  background-image: url(${img});
+  background-repeat: no-repeat;
+  height: 20rem;
+  background-size: cover;
 `;
 
 export const NavWrap = styled.div`
@@ -59,8 +56,6 @@ export const NavWrap = styled.div`
 `;
 
 export const ReviewsContainer = styled.div`
-  // display: flex;
-  // justify-content: space-evenly;
   background-color: #efeadf;
 `;
 

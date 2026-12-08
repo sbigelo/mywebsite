@@ -1,10 +1,9 @@
-import React from 'react';
+import React, {useState} from 'react';
 import {
   Container,
   Title,
   NavBarContainer,
-  TitleContainer,
-  ContentContainer,
+  HomeContentContainer,
   NavWrap,
   ReviewsContainer,
   ReviewsTitle,
@@ -13,10 +12,10 @@ import {
 } from './App.styles';
 // import NavButtons from './NavButtons';
 import Reviews from './Reviews';
-import DropdownMenus from './DropdownMenus'
+import DropdownMenus from './DropdownMenus';
 
 const LawnCare = () => {
-  // const [selectedBox, setSelectedBox] = useState(2);
+  const [selectedNav, setSelectedNav] = useState('home');
 
   // const cardHeaders = [
   //   { title: 'Reviews', id: 'reviews' },
@@ -41,28 +40,25 @@ const LawnCare = () => {
     },
   ];
 
-  const handleClick = (i) => {
-    setSelectedBox(i);
-    scrollToDiv(i);
-  };
+  // const handleClick = (i) => {
+  //   setSelectedBox(i);
+  //   scrollToDiv(i);
+  // };
 
-  const scrollToDiv = (i) => {
-    const scrollDown = document.getElementById(`scroll-${i}`);
-    scrollDown.scrollIntoView({
-      behavior: 'smooth',
-    });
-  };
+  // const scrollToDiv = (i) => {
+  //   const scrollDown = document.getElementById(`scroll-${i}`);
+  //   scrollDown.scrollIntoView({
+  //     behavior: 'smooth',
+  //   });
+  // };
 
   return (
     <>
-      <Container id="scroll-2">
-        <NavBarContainer>
-          <TitleContainer>
-            <Title>Sean's Lawn Care</Title>
-          </TitleContainer>
-          <NavWrap>
-            <DropdownMenus />
-            {/* {cardHeaders.map((header, i) => (
+      <NavBarContainer>
+          <Title onClick={() => setSelectedNav('home')}>Sean's Lawn Care</Title>
+        <NavWrap>
+          <DropdownMenus selectedNav={selectedNav} setSelectedNav={setSelectedNav}/>
+          {/* {cardHeaders.map((header, i) => (
               <NavButtons
                 key={Math.random()}
                 header={header.title}
@@ -73,15 +69,16 @@ const LawnCare = () => {
                 scrollToDiv={scrollToDiv}
               />
             ))} */}
-          </NavWrap>
-        </NavBarContainer>
-        <ContentContainer>
+        </NavWrap>
+      </NavBarContainer>
+      {selectedNav === "home" && <>
+         <Container id="scroll-2">
+        <HomeContentContainer>
           <QuoteHeader id="scroll-1" style={{ marginTop: 0 }}>
             Get your quote today!
           </QuoteHeader>
-
           <p>Sign up today and recieve a 35% discount!</p>
-        </ContentContainer>
+        </HomeContentContainer>
       </Container>
       <ReviewsContainer id="scroll-0">
         <ReviewsTitle>What people are saying</ReviewsTitle>
@@ -91,6 +88,8 @@ const LawnCare = () => {
           ))}
         </ReviewsWrap>
       </ReviewsContainer>
+      </>}
+   
     </>
   );
 };
