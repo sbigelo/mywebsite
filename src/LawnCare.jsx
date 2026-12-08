@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React from 'react';
 import {
   Container,
   Title,
@@ -11,16 +11,17 @@ import {
   ReviewsWrap,
   QuoteHeader,
 } from './App.styles';
-import NavButtons from './NavButtons';
+// import NavButtons from './NavButtons';
 import Reviews from './Reviews';
+import DropdownMenus from './DropdownMenus'
 
 const LawnCare = () => {
-  const [selectedBox, setSelectedBox] = useState(2);
+  // const [selectedBox, setSelectedBox] = useState(2);
 
-  const cardHeaders = [
-    { title: 'Reviews', id: 'reviews' },
-    { title: 'F.A.Q.', id: 'faq' },
-  ];
+  // const cardHeaders = [
+  //   { title: 'Reviews', id: 'reviews' },
+  //   { title: 'F.A.Q.', id: 'faq' },
+  // ];
 
   const reviewHeaders = [
     {
@@ -60,7 +61,8 @@ const LawnCare = () => {
             <Title>Sean's Lawn Care</Title>
           </TitleContainer>
           <NavWrap>
-            {cardHeaders.map((header, i) => (
+            <DropdownMenus />
+            {/* {cardHeaders.map((header, i) => (
               <NavButtons
                 key={Math.random()}
                 header={header.title}
@@ -70,7 +72,7 @@ const LawnCare = () => {
                 handleClick={handleClick}
                 scrollToDiv={scrollToDiv}
               />
-            ))}
+            ))} */}
           </NavWrap>
         </NavBarContainer>
         <ContentContainer>
