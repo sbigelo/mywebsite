@@ -2,7 +2,18 @@ import styled from 'styled-components';
 
 export const Dropdown = styled.div`
   width: 7rem;
+  display: flex;
+  gap: 0.4rem;
 
+  h1 {
+    font-size: 1.2rem;
+  }
+
+  img {
+    width: 0.65rem;
+    height: 0.65rem;
+    align-self: center;
+  }
 `;
 
 export const DropdownContent = styled.div`
