@@ -13,6 +13,7 @@ import {
 // import NavButtons from './NavButtons';
 import Reviews from './Reviews';
 import DropdownMenus from './DropdownMenus';
+import LawnLogo from './LawnLogo.png'
 
 const LawnCare = () => {
   const [selectedNav, setSelectedNav] = useState('home');
@@ -55,6 +56,7 @@ const LawnCare = () => {
   return (
     <>
       <NavBarContainer>
+        <img src={LawnLogo} alt="lawn-logo" />
           <Title onClick={() => setSelectedNav('home')}>Sean's Lawn Care</Title>
         <NavWrap>
           <DropdownMenus selectedNav={selectedNav} setSelectedNav={setSelectedNav}/>

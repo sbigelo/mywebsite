@@ -5,6 +5,10 @@ export const Dropdown = styled.div`
   display: flex;
   gap: 0.4rem;
 
+  &:hover {
+    cursor: pointer;
+  }
+
   h1 {
     font-size: 1.2rem;
   }
@@ -32,5 +36,6 @@ export const DropdownContent = styled.div`
   p:hover {
     color: white;
     background: #055440;
+    cursor: pointer;
   }
 `;

@@ -10,6 +10,10 @@ export const Title = styled.h1`
   font-size: 25px;
   color: #055440;
   margin: 10px;
+
+  &:hover {
+    cursor: pointer;
+  }
 `;
 
 export const NavBarContainer = styled.div`
@@ -17,13 +21,11 @@ export const NavBarContainer = styled.div`
   display: flex;
   position: fixed;
   background: white;
-  height: 50px;
+  height: 5rem;
   z-index: 2;
 `;
 
 export const AboutButton = styled.div`
-  // color: ${(props) => (props.clickedOnButton ? 'green' : 'yellow')};
-
   border-radius: 50%;
   border: 7px solid black;
   color: white;
@@ -37,9 +39,6 @@ export const AboutButton = styled.div`
 
 export const ButtonsContainer = styled.div`
   display: flex;
-  div {
-    outline: ${(props) => (props.clicked === props.index ? '3px solid white' : '1px solid black')};
-  }
 `;
 
 export const HomeContentContainer = styled.div`
