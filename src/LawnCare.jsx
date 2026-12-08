@@ -9,6 +9,7 @@ import {
   ReviewsTitle,
   ReviewsWrap,
   QuoteHeader,
+  TitleAndImage,
 } from './App.styles';
 // import NavButtons from './NavButtons';
 import Reviews from './Reviews';
@@ -22,12 +23,12 @@ const LawnCare = () => {
   const reviewHeaders = [
     {
       review:
-        'My lawn is much more greener and more lush than before we started using TruGreen! I love how they leave feedback and tips on how to improve my lawn!',
-      name: 'Justin P',
+        'My lawn is much more greener and more lush than before we started using your lawn care! I love how they leave feedback and tips on how to improve my lawn!',
+      name: 'Jeff P',
     },
     {
       review:
-        'My grass look great since we did the aeration and seeding! I gave your number to my neighbor',
+        'My grass look great since we did the aeration and seeding! I gave your number to my neighbor and he could not be happier.',
       name: 'Jessica H',
     },
     {
@@ -47,8 +48,10 @@ const LawnCare = () => {
   return (
     <>
       <NavBarContainer>
-        <img src={LawnLogo} alt="lawn-logo" />
-        <Title onClick={() => setSelectedNav('home')}>Sean's Lawn Care</Title>
+        <TitleAndImage>
+          <img src={LawnLogo} alt="lawn-logo" />
+          <Title onClick={() => setSelectedNav('home')}>Sean's Lawn Care</Title>
+        </TitleAndImage>
         <NavWrap>
           <DropdownMenus selectedNav={selectedNav} setSelectedNav={setSelectedNav} />
         </NavWrap>

@@ -1,5 +1,5 @@
 import { useRef } from 'react';
-import {QuoteButton} from './App.styles'
+import { QuoteButton, CloseButton, ContactUsContainer } from './App.styles';
 
 const ContactUsModal = () => {
   const dialogRef = useRef(null);
@@ -20,7 +20,7 @@ const ContactUsModal = () => {
 
 
   return (
-    <div>
+    <ContactUsContainer>
       <QuoteButton onClick={openModal}>Contact Us</QuoteButton>
 
       <dialog
@@ -30,9 +30,9 @@ const ContactUsModal = () => {
       >
         <h2>Call to get your personalized quote</h2>
         <h3>(555) 555-8675</h3>
-        <button onClick={closeModal}>Close</button>
+        <CloseButton onClick={closeModal}>Close</CloseButton>
       </dialog>
-    </div>
+    </ContactUsContainer>
   );
 }
 

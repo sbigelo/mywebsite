@@ -24,6 +24,7 @@ export const NavBarContainer = styled.div`
   background: white;
   height: 5rem;
   z-index: 2;
+  justify-content: space-between;
 `;
 
 export const AboutButton = styled.div`
@@ -69,7 +70,7 @@ export const ReviewBox = styled.div`
   border-radius: 11%;
   padding: 10px;
   width: 220px;
-  margin: 0 0 200px 0;
+  margin: 0 0 10rem 0;
 `;
 
 export const ReviewsTitle = styled.h1`
@@ -104,5 +105,26 @@ export const QuoteButton = styled.button`
 
   &:hover {
     cursor: pointer;
+  }
+`;
+
+export const TitleAndImage = styled.div`
+  display: flex;
+
+  img {
+    width: 10rem;
+  }
+`;
+
+export const CloseButton = styled.button`
+  border: #055440 1px solid;
+  background: white;
+  border-radius: 2rem;
+  margin-left: 24rem;
+`;
+
+export const ContactUsContainer = styled.div`
+  h2, h3 {
+    color: #055440;
   }
 `;
