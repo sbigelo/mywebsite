@@ -20,7 +20,7 @@ import {
   ReviewsBallsWrapper,
   HomeMenu,
   OurTeamContainer,
-  OurTeamBox,
+  OurTeamTitle,
 } from './App.styles';
 // import NavButtons from './NavButtons';
 import Reviews from './Reviews';
@@ -135,10 +135,10 @@ const LawnCare = () => {
       )}
       {selectedNav === 'our team' && (
         <>
-          <OurTeamContainer>
+          <OurTeamTitle>
             <h1>Meet The Talent Behind The Finest Landscapes</h1>
-          </OurTeamContainer>
-          <OurTeamBox>
+          </OurTeamTitle>
+          <OurTeamContainer>
             {teamData.map((member) => {
               return (
                 <OurTeam
@@ -149,7 +149,7 @@ const LawnCare = () => {
                 />
               );
             })}
-          </OurTeamBox>
+          </OurTeamContainer>
         </>
       )}
     </>

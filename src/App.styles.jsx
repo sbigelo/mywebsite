@@ -220,7 +220,7 @@ export const ReviewTitle = styled.h1`
   padding-left: 0.75rem;
 `;
 
-export const OurTeamContainer = styled.div`
+export const OurTeamTitle = styled.div`
   background-image: url(${OurTeamBackyard});
   height: 40rem;
   background-size: cover;
@@ -235,5 +235,36 @@ export const OurTeamContainer = styled.div`
 `;
 
 export const OurTeamBox = styled.div`
+  padding-top: 6rem;
 
+  h1,
+  h2 {
+    justify-self: center;
+  }
+
+  p {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    overflow: hidden;
+    max-width: 21rem;
+    justify-self: center;
+  }
+`;
+
+export const EmptyProfileImage = styled.img`
+  max-width: 14rem;
+  display: flex;
+  justify-self: center;
+`;
+
+export const OurTeamContainer = styled.div`
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  width: 100%;
+
+  @media (max-width: 768px) {
+    grid-template-columns: repeat(1, 1fr);
+  }
 `;
