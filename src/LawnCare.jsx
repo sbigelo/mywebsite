@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useRef } from 'react';
 import {
   Container,
   Title,
@@ -53,6 +53,32 @@ const LawnCare = () => {
   ];
 
 
+  const dragStart = useRef(null);
+
+  const handleDragStart = (e) => {
+    dragStart.current = e.clientX;
+    e.currentTarget.setPointerCapture(e.pointerId);
+  };
+
+  const handleDragEnd = (e) => {
+    if (dragStart.current === null) return;
+
+    const dragDistance = dragStart.current - e.clientX;
+
+    if (dragDistance > 50) {
+      setSelectedReviewNumber((prev) => (prev + 1) % reviewHeaders.length);
+    } else if (dragDistance < -50) {
+      setSelectedReviewNumber((prev) => (prev - 1 + reviewHeaders.length) % reviewHeaders.length);
+    }
+
+    dragStart.current = null;
+  };
+
+  const handleDragCancel = () => {
+    dragStart.current = null;
+  };
+
+
   return (
     <>
       <NavBarContainer>
@@ -80,11 +106,15 @@ const LawnCare = () => {
               <ReviewsBall onClick={() => setSelectedReviewNumber(1)} />
               <ReviewsBall onClick={() => setSelectedReviewNumber(2)} />
             </ReviewsBallsWrapper>
-            <ReviewsWrap>
-                <Reviews
-                  review={reviewHeaders[selectedReviewNumber].review}
-                  name={reviewHeaders[selectedReviewNumber].name}
-                />
+            <ReviewsWrap
+              onPointerDown={handleDragStart}
+              onPointerUp={handleDragEnd}
+              onPointerCancel={handleDragCancel}
+            >
+              <Reviews
+                review={reviewHeaders[selectedReviewNumber].review}
+                name={reviewHeaders[selectedReviewNumber].name}
+              />
             </ReviewsWrap>
           </ReviewsContainer>
         </>

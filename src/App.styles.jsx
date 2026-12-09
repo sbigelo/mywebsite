@@ -83,6 +83,14 @@ export const ReviewsTitle = styled.h1`
 export const ReviewsWrap = styled.div`
   display: flex;
   justify-content: space-evenly;
+
+  cursor: grab;
+  user-select: none;
+  touch-action: pan-y;
+
+  &:active {
+    cursor: grabbing;
+  }
 `;
 
 export const ReviewName = styled.p`
