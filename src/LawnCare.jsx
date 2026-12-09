@@ -11,12 +11,18 @@ import {
   QuoteHeader,
   TitleAndImage,
   OurStoryContainer,
+  OurStoryText,
+  OurStoryHeader,
+  OurStorySubHeader,
+  OurStoryStairsImage,
+  OurStoryBox,
 } from './App.styles';
 // import NavButtons from './NavButtons';
 import Reviews from './Reviews';
 import DropdownMenus from './DropdownMenus';
 import LawnLogo from './LawnLogo.png'
 import ContactUsModal from './ContactUsModal'
+import OurStoryStairs from './OurStoryStairs.png';
 
 
 const LawnCare = () => {
@@ -81,10 +87,23 @@ const LawnCare = () => {
         <>
           <OurStoryContainer>
             <h1>Discover the difference</h1>
-            <h2>
-             For over 25 years we have looked after the most pristine landscapes.
-            </h2>
+            <h2>For over 25 years we have looked after the most pristine landscapes.</h2>
           </OurStoryContainer>
+          <OurStoryBox>
+            <OurStoryText>
+              <OurStoryHeader>Rooted in Quality, Growing with Care</OurStoryHeader>
+              <OurStorySubHeader>
+                Our passion for beautiful, healthy lawns drives everything we do. We believe a
+                well-maintained outdoor space is more than just grass. It's a place to relax,
+                gather, and create lasting memories. With a commitment to quality, reliability, and
+                attention to detail, we provide personalized lawn care services designed to keep
+                your property looking its best. From routine maintenance to seasonal cleanups, we
+                treat every lawn as if it were our own. Our mission is simple: to make lawn care
+                effortless while creating outdoor spaces you can be proud of.
+              </OurStorySubHeader>
+            </OurStoryText>
+            <OurStoryStairsImage src={OurStoryStairs} alt="stairs" />
+          </OurStoryBox>
         </>
       )}
     </>

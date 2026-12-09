@@ -136,14 +136,40 @@ export const OurStoryContainer = styled.div`
   background-image: url(${OurStoryLawn});
   height: 40rem;
   background-size: cover;
+  padding-left: 3rem;
 
   h1 {
     padding-top: 25rem;
     color: white;
     font-weight: bold;
+    margin-top: 0;
   }
 
   h2 {
     color: white;
   }
+`;
+
+export const OurStoryText = styled.div`
+padding-left: 3rem;
+`;
+
+export const OurStoryHeader = styled.h1`
+  color: #055440;
+`;
+
+export const OurStorySubHeader = styled.h2`
+  font-size: 1rem;
+  line-height: 1.5rem;
+`;
+
+export const OurStoryStairsImage = styled.img`
+  width: 30rem;
+  padding-right: 3rem;
+`;
+
+export const OurStoryBox = styled.div`
+  display: flex;
+  padding: 10rem 0 10rem 0;
+  gap: 4rem;
 `;
