@@ -18,7 +18,6 @@ export const Dropdown = styled.div`
 
   &:hover {
     cursor: pointer;
-    border-bottom: 1px solid black;
   }
 `;
 

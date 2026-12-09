@@ -59,8 +59,18 @@ export const HomeContentContainer = styled.div`
 
 export const NavWrap = styled.div`
   align-self: center;
-//   display: flex;
+  display: flex;
 `;
+
+export const HomeMenu = styled.h1`
+  font-size: 1.2rem;
+  padding-right: 1rem;
+
+  &:hover {
+    cursor: pointer;
+  }
+`;
+
 
 export const ReviewsContainer = styled.div`
   background-color: white;
@@ -207,8 +217,4 @@ export const ReviewTitle = styled.h1`
   font-weight: 300;
   border-left: solid #01926d 4px;
   padding-left: 0.75rem;
-`;
-
-export const HomeMenu = styled.h1`
-
 `;
