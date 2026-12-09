@@ -62,15 +62,12 @@ export const NavWrap = styled.div`
 `;
 
 export const ReviewsContainer = styled.div`
-  background-color: #efeadf;
+  background-color: white;
 `;
 
 export const ReviewBox = styled.div`
-  border: 2px solid grey;
-  background: white;
-  border-radius: 11%;
   padding: 10px;
-  width: 220px;
+  max-width: 80%;
   margin: 0 0 10rem 0;
 `;
 
@@ -91,6 +88,7 @@ export const ReviewsWrap = styled.div`
 export const ReviewName = styled.p`
   color: #898989;
   font-weight: 600;
+  justify-self: end;
 `;
 
 export const QuoteHeader = styled.h1`
@@ -189,4 +187,11 @@ export const ReviewsBallsWrapper = styled.div`
   display: flex;
   gap: 1rem;
   justify-content: center;
+`;
+
+export const ReviewTitle = styled.h1`
+  font-size: 1.5rem;
+  font-weight: 300;
+  border-left: solid #01926d 4px;
+  padding-left: 0.75rem;
 `;

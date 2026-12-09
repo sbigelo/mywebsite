@@ -1,11 +1,11 @@
 import React from 'react';
 
-import { ReviewBox, ReviewName } from './App.styles';
+import { ReviewBox, ReviewName, ReviewTitle } from './App.styles';
 
 const Reviews = ({ review, name }) => {
   return (
     <ReviewBox>
-      {review}
+      <ReviewTitle>{review}</ReviewTitle>
       <br />
       <ReviewName> - {name}</ReviewName>
     </ReviewBox>
