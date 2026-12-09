@@ -1,5 +1,6 @@
 import styled from 'styled-components';
-import img from './LawnMowing.jpg';
+import HomeLawn from './LawnMowing.jpg';
+import OurStoryLawn from './OurStoryLawn.png';
 
 export const Container = styled.div`
   width: 100%;
@@ -46,7 +47,7 @@ export const ButtonsContainer = styled.div`
 export const HomeContentContainer = styled.div`
   padding: 250px 0 0 4rem;
   position: relative;
-  background-image: url(${img});
+  background-image: url(${HomeLawn});
   background-repeat: no-repeat;
   height: 25rem;
   background-size: cover;
@@ -128,5 +129,21 @@ export const CloseButton = styled.button`
 export const ContactUsContainer = styled.div`
   h2, h3 {
     color: #055440;
+  }
+`;
+
+export const OurStoryContainer = styled.div`
+  background-image: url(${OurStoryLawn});
+  height: 40rem;
+  background-size: cover;
+
+  h1 {
+    padding-top: 25rem;
+    color: white;
+    font-weight: bold;
+  }
+
+  h2 {
+    color: white;
   }
 `;

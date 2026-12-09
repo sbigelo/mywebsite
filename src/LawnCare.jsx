@@ -10,12 +10,14 @@ import {
   ReviewsWrap,
   QuoteHeader,
   TitleAndImage,
+  OurStoryContainer,
 } from './App.styles';
 // import NavButtons from './NavButtons';
 import Reviews from './Reviews';
 import DropdownMenus from './DropdownMenus';
 import LawnLogo from './LawnLogo.png'
 import ContactUsModal from './ContactUsModal'
+
 
 const LawnCare = () => {
   const [selectedNav, setSelectedNav] = useState('home');
@@ -73,6 +75,16 @@ const LawnCare = () => {
               ))}
             </ReviewsWrap>
           </ReviewsContainer>
+        </>
+      )}
+      {selectedNav === 'our story' && (
+        <>
+          <OurStoryContainer>
+            <h1>Discover the difference</h1>
+            <h2>
+             For over 25 years we have looked after the most pristine landscapes.
+            </h2>
+          </OurStoryContainer>
         </>
       )}
     </>

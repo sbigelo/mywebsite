@@ -5,18 +5,20 @@ export const Dropdown = styled.div`
   display: flex;
   gap: 0.4rem;
 
-  &:hover {
-    cursor: pointer;
-  }
-
   h1 {
     font-size: 1.2rem;
   }
 
   img {
+    padding-top: 0.25rem;
     width: 0.65rem;
     height: 0.65rem;
     align-self: center;
+  }
+
+  &:hover {
+    cursor: pointer;
+    border-bottom: 1px solid black;
   }
 `;
 
