@@ -183,18 +183,22 @@ export const OurStoryBox = styled.div`
 `;
 
 export const ReviewsBall = styled.button`
-  width: 6px;
-  height: 16px;
+  width: 12px;
+  height: 12px;
   border-radius: 50%;
-  justify-self: center;
-  display: flex;
-  margin-bottom: 1rem;
+  border: none;
+  cursor: pointer;
+
+  background-color: ${({ $isActive }) => ($isActive ? '#2e7d32' : '#cccccc')};
+
+  transition: background-color 0.8s ease;
 `;
 
 export const ReviewsBallsWrapper = styled.div`
   display: flex;
   gap: 1rem;
   justify-content: center;
+  padding-bottom: 1rem;
 `;
 
 export const ReviewTitle = styled.h1`
