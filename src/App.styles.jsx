@@ -75,11 +75,12 @@ export const ReviewBox = styled.div`
 `;
 
 export const ReviewsTitle = styled.h1`
-  font-size: 20px;
+  font-size: 2rem;
   display: flex;
   justify-content: center;
   margin-top: 0;
   padding: 50px 0 50px 0;
+  color: #055440;
 `;
 
 export const ReviewsWrap = styled.div`
@@ -127,7 +128,8 @@ export const CloseButton = styled.button`
 `;
 
 export const ContactUsContainer = styled.div`
-  h2, h3 {
+  h2,
+  h3 {
     color: #055440;
   }
 `;
@@ -151,7 +153,7 @@ export const OurStoryContainer = styled.div`
 `;
 
 export const OurStoryText = styled.div`
-padding-left: 3rem;
+  padding-left: 3rem;
 `;
 
 export const OurStoryHeader = styled.h1`
@@ -172,4 +174,19 @@ export const OurStoryBox = styled.div`
   display: flex;
   padding: 10rem 0 10rem 0;
   gap: 4rem;
+`;
+
+export const ReviewsBall = styled.button`
+  width: 6px;
+  height: 16px;
+  border-radius: 50%;
+  justify-self: center;
+  display: flex;
+  margin-bottom: 1rem;
+`;
+
+export const ReviewsBallsWrapper = styled.div`
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
 `;
