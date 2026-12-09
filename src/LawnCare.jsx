@@ -18,6 +18,7 @@ import {
   OurStoryBox,
   ReviewsBall,
   ReviewsBallsWrapper,
+  // HomeMenu,
 } from './App.styles';
 // import NavButtons from './NavButtons';
 import Reviews from './Reviews';
@@ -67,6 +68,7 @@ const LawnCare = () => {
           <Title onClick={() => setSelectedNav('home')}>Sean's Lawn Care</Title>
         </TitleAndImage>
         <NavWrap>
+          {/* <HomeMenu>Home</HomeMenu> */}
           <DropdownMenus selectedNav={selectedNav} setSelectedNav={setSelectedNav} />
         </NavWrap>
       </NavBarContainer>
