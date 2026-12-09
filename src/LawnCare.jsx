@@ -19,20 +19,22 @@ import {
   ReviewsBall,
   ReviewsBallsWrapper,
   HomeMenu,
+  OurTeamContainer,
+  OurTeamBox,
 } from './App.styles';
 // import NavButtons from './NavButtons';
 import Reviews from './Reviews';
 import DropdownMenus from './DropdownMenus';
-import LawnLogo from './LawnLogo.png'
-import ContactUsModal from './ContactUsModal'
+import LawnLogo from './LawnLogo.png';
+import ContactUsModal from './ContactUsModal';
 import OurStoryStairs from './OurStoryStairs.png';
-import { reviewHeaders } from './ReviewsData'
-
+import { reviewHeaders } from './ReviewsData';
+import { teamData } from './OurTeamData';
+import OurTeam from './OurTeam';
 
 const LawnCare = () => {
   const [selectedNav, setSelectedNav] = useState('home');
-  const [selectedReviewNumber , setSelectedReviewNumber] = useState(0)
-
+  const [selectedReviewNumber, setSelectedReviewNumber] = useState(0);
 
   const dragStart = useRef(null);
 
@@ -61,8 +63,7 @@ const LawnCare = () => {
 
   const homeClicked = () => {
     setSelectedNav('home');
-  }
-
+  };
 
   return (
     <>
@@ -130,6 +131,25 @@ const LawnCare = () => {
             </OurStoryText>
             <OurStoryStairsImage src={OurStoryStairs} alt="stairs" />
           </OurStoryBox>
+        </>
+      )}
+      {selectedNav === 'our team' && (
+        <>
+          <OurTeamContainer>
+            <h1>Meet The Talent Behind The Finest Landscapes</h1>
+          </OurTeamContainer>
+          <OurTeamBox>
+            {teamData.map((member) => {
+              return (
+                <OurTeam
+                  key={member.name}
+                  name={member.name}
+                  title={member.title}
+                  description={member.description}
+                />
+              );
+            })}
+          </OurTeamBox>
         </>
       )}
     </>

@@ -1,6 +1,7 @@
 import styled from 'styled-components';
 import HomeLawn from './LawnMowing.jpg';
 import OurStoryLawn from './OurStoryLawn.png';
+import OurTeamBackyard from './OurTeamBackyard.png'
 
 export const Container = styled.div`
   width: 100%;
@@ -217,4 +218,22 @@ export const ReviewTitle = styled.h1`
   font-weight: 300;
   border-left: solid #01926d 4px;
   padding-left: 0.75rem;
+`;
+
+export const OurTeamContainer = styled.div`
+  background-image: url(${OurTeamBackyard});
+  height: 40rem;
+  background-size: cover;
+  padding-left: 3rem;
+
+  h1 {
+    padding-top: 25rem;
+    color: white;
+    font-weight: bold;
+    margin-top: 0;
+  }
+`;
+
+export const OurTeamBox = styled.div`
+
 `;
