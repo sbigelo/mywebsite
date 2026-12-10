@@ -101,3 +101,19 @@ export const Message = styled.div`
     margin-bottom: 1rem;
   }
 `;
+
+export const SubmitButton = styled.button`
+  background: #055440;
+  border: none;
+  color: white;
+  height: 2rem;
+  border-radius: 2rem;
+  width: 7rem;
+  font-size: 1rem;
+  margin-left: 1rem;
+
+  &:hover {
+    cursor: pointer;
+    background: #043126;
+  }
+`;

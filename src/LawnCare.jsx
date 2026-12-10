@@ -32,6 +32,7 @@ import {
   PhoneAndEmail,
   PhoneAndEmailWrapper,
   Message,
+  SubmitButton,
 } from './Contact.styled';
 // import NavButtons from './NavButtons';
 import Reviews from './Reviews';
@@ -195,7 +196,7 @@ const LawnCare = () => {
                   <h3>Let us know how can help</h3>
                   <textarea name="message" type="text" defaultValue=""></textarea>
                 </Message>
-                <button type="submit">Submit</button>
+                <SubmitButton type="submit">Submit</SubmitButton>
               </form>
             </ContactLeftBox>
             <ContactRightBox>
