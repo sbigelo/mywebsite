@@ -24,6 +24,7 @@ export const ContactBackground = styled.div`
 export const ContactLeftBox = styled.div`
   width: 50%;
   padding-left: 2rem;
+  min-height: 45rem;
 
   h1 {
     color: #055440;
@@ -87,12 +88,13 @@ export const PhoneAndEmailWrapper = styled.div`
 `;
 
 export const Message = styled.div`
-  padding-left: 1rem;
+  padding: 0.5rem 0 2rem 1rem;
 
-  input {
-    width: 90%;
+  textarea {
+    width: 95%;
     height: 9rem;
     border: 1px solid #c1c1c1;
+    resize: none;
   }
 
   h3 {

@@ -193,7 +193,7 @@ const LawnCare = () => {
                 </PhoneAndEmail>
                 <Message>
                   <h3>Let us know how can help</h3>
-                  <input name="message" type="text" defaultValue="" />
+                  <textarea name="message" type="text" defaultValue=""></textarea>
                 </Message>
                 <button type="submit">Submit</button>
               </form>
