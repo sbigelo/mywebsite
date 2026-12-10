@@ -18,7 +18,7 @@ import {
   OurStoryBox,
   ReviewsBall,
   ReviewsBallsWrapper,
-  HomeMenu,
+  ContactNav,
   OurTeamContainer,
   OurTeamTitle,
 } from './App.styles';
@@ -61,20 +61,16 @@ const LawnCare = () => {
     dragStart.current = null;
   };
 
-  const homeClicked = () => {
-    setSelectedNav('home');
-  };
-
   return (
     <>
       <NavBarContainer>
         <TitleAndImage>
           <img src={LawnLogo} alt="lawn-logo" />
-          <Title onClick={() => homeClicked()}>Sean's Lawn Care</Title>
+          <Title onClick={() => setSelectedNav('home')}>Sean's Lawn Care</Title>
         </TitleAndImage>
         <NavWrap>
           <DropdownMenus selectedNav={selectedNav} setSelectedNav={setSelectedNav} />
-          <HomeMenu onClick={() => homeClicked()}>Home</HomeMenu>
+          <ContactNav onClick={() => setSelectedNav('contact')}>Contact</ContactNav>
         </NavWrap>
       </NavBarContainer>
       {selectedNav === 'home' && (
@@ -150,6 +146,11 @@ const LawnCare = () => {
               );
             })}
           </OurTeamContainer>
+        </>
+      )}
+      {selectedNav === 'contact' && (
+        <>
+        <p>contact</p>
         </>
       )}
     </>

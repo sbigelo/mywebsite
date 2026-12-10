@@ -1,7 +1,19 @@
-import styled from 'styled-components';
+import styled, { keyframes } from 'styled-components';
 import HomeLawn from './LawnMowing.jpg';
 import OurStoryLawn from './OurStoryLawn.png';
 import OurTeamBackyard from './OurTeamBackyard.png';
+
+const fadeInUp = keyframes`
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+`;
 
 export const Container = styled.div`
   width: 100%;
@@ -63,7 +75,7 @@ export const NavWrap = styled.div`
   display: flex;
 `;
 
-export const HomeMenu = styled.h1`
+export const ContactNav = styled.h1`
   font-size: 1.2rem;
   padding-right: 1rem;
 
@@ -89,6 +101,7 @@ export const ReviewsTitle = styled.h1`
   margin-top: 0;
   padding: 50px 0 50px 0;
   color: #055440;
+  animation: ${fadeInUp} 0.8s ease-out forwards;
 `;
 
 export const ReviewsWrap = styled.div`
@@ -176,6 +189,7 @@ export const OurStoryText = styled.div`
 
 export const OurStoryHeader = styled.h1`
   color: #055440;
+  animation: ${fadeInUp} 0.8s ease-out forwards;
 `;
 
 export const OurStorySubHeader = styled.h2`
