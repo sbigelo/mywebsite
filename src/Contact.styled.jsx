@@ -27,6 +27,12 @@ export const ContactLeftBox = styled.div`
   h1 {
     color: #055440;
   }
+
+  h2 {
+    border-bottom: 1px solid gray;
+    margin-bottom: 2rem;
+    font-size: 1.4rem;
+  }
 `;
 
 export const ContactRightBox = styled.div`
@@ -38,5 +44,19 @@ export const ContactRightBox = styled.div`
 `;
 
 export const FirstAndLastName = styled.div`
+  padding-left: 1rem;
   display: flex;
+
+   div, input {
+    width: 90%;
+  }
 `;
+
+export const Name = styled.div`
+  h3 {
+    margin-top: 0.2rem;
+    color: gray;
+    font-size: 0.9rem;
+  }
+`;
+

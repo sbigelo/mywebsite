@@ -28,6 +28,7 @@ import {
   ContactLeftBox,
   ContactRightBox,
   FirstAndLastName,
+  Name,
 } from './Contact.styled';
 // import NavButtons from './NavButtons';
 import Reviews from './Reviews';
@@ -68,9 +69,7 @@ const LawnCare = () => {
     dragStart.current = null;
   };
 
-  const handleSubmit = () => {
-
-  }
+  const handleSubmit = () => {};
 
   return (
     <>
@@ -168,9 +167,16 @@ const LawnCare = () => {
             <ContactLeftBox>
               <h1>Fill This Out and We'll Get The Grass Rolling</h1>
               <form onSubmit={handleSubmit}>
+                <h2>Name</h2>
                 <FirstAndLastName>
-                  <input name="first" type="text" defaultValue="" />
-                  <input name="last" type="text" defaultValue="" />
+                  <Name>
+                    <input name="first" type="text" defaultValue="" />
+                    <h3>First</h3>
+                  </Name>
+                  <Name>
+                    <input name="last" type="text" defaultValue="" />
+                    <h3>Last</h3>
+                  </Name>
                 </FirstAndLastName>
                 <input name="phone" type="text" defaultValue="" />
                 <input name="email" type="text" defaultValue="" />
