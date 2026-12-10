@@ -141,7 +141,8 @@ export const CloseButton = styled.button`
   border: #055440 1px solid;
   background: white;
   border-radius: 2rem;
-  margin-left: 24rem;
+  display: flex;
+  justify-self: end;
 `;
 
 export const ContactUsContainer = styled.div`
