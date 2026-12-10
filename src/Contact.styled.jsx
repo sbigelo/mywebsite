@@ -54,7 +54,7 @@ export const FirstAndLastName = styled.div`
   }
 
   input {
-    height: 45px;
+    height: 2.813rem;
     border: 1px solid #c1c1c1;
   }
 `;
@@ -81,7 +81,21 @@ export const PhoneAndEmailWrapper = styled.div`
 
   input {
     width: 90%;
-    height: 45px;
+    height: 2.813rem;
     border: 1px solid #c1c1c1;
+  }
+`;
+
+export const Message = styled.div`
+  padding-left: 1rem;
+
+  input {
+    width: 90%;
+    height: 9rem;
+    border: 1px solid #c1c1c1;
+  }
+
+  h3 {
+    margin-bottom: 1rem;
   }
 `;
