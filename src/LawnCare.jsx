@@ -22,7 +22,13 @@ import {
   OurTeamContainer,
   OurTeamTitle,
 } from './App.styles';
-import { ContactFormContainer, ContactInfoContainer, ContactBackground } from './Contact.styled';
+import {
+  ContactInfoContainer,
+  ContactBackground,
+  ContactLeftBox,
+  ContactRightBox,
+  FirstAndLastName,
+} from './Contact.styled';
 // import NavButtons from './NavButtons';
 import Reviews from './Reviews';
 import DropdownMenus from './DropdownMenus';
@@ -61,6 +67,10 @@ const LawnCare = () => {
   const handleDragCancel = () => {
     dragStart.current = null;
   };
+
+  const handleSubmit = () => {
+
+  }
 
   return (
     <>
@@ -150,15 +160,30 @@ const LawnCare = () => {
         </>
       )}
       {selectedNav === 'contact' && (
-        <ContactBackground>
-
-          <ContactFormContainer>
+        <>
+          <ContactBackground>
             <h1>Contact Us To Transform Your Landscape</h1>
-          </ContactFormContainer>
+          </ContactBackground>
           <ContactInfoContainer>
+            <ContactLeftBox>
+              <h1>Fill This Out and We'll Get The Grass Rolling</h1>
+              <form onSubmit={handleSubmit}>
+                <FirstAndLastName>
+                  <input name="first" type="text" defaultValue="" />
+                  <input name="last" type="text" defaultValue="" />
+                </FirstAndLastName>
+                <input name="phone" type="text" defaultValue="" />
+                <input name="email" type="text" defaultValue="" />
+                <input name="message" type="text" defaultValue="" />
 
+                <button type="submit">Submit</button>
+              </form>
+            </ContactLeftBox>
+            <ContactRightBox>
+              <h1>Contact Information</h1>
+            </ContactRightBox>
           </ContactInfoContainer>
-        </ContactBackground>
+        </>
       )}
     </>
   );

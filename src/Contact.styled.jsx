@@ -1,9 +1,9 @@
 import styled from 'styled-components';
-import ContactBackgroundImage from './Images/ContactUsLawn.png'
+import ContactBackgroundImage from './Images/ContactUsLawn.png';
 
-export const ContactFormContainer = styled.div``;
-
-export const ContactInfoContainer = styled.div``;
+export const ContactInfoContainer = styled.div`
+  display: flex;
+`;
 
 export const ContactBackground = styled.div`
   padding: 250px 0 0 4rem;
@@ -19,4 +19,24 @@ export const ContactBackground = styled.div`
     color: white;
     justify-self: center;
   }
+`;
+
+export const ContactLeftBox = styled.div`
+  width: 50%;
+
+  h1 {
+    color: #055440;
+  }
+`;
+
+export const ContactRightBox = styled.div`
+  width: 50%;
+
+  h1 {
+    color: #055440;
+  }
+`;
+
+export const FirstAndLastName = styled.div`
+  display: flex;
 `;
