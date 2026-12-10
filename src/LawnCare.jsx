@@ -22,6 +22,7 @@ import {
   OurTeamContainer,
   OurTeamTitle,
 } from './App.styles';
+import { ContactFormContainer, ContactInfoContainer, ContactBackground } from './Contact.styled';
 // import NavButtons from './NavButtons';
 import Reviews from './Reviews';
 import DropdownMenus from './DropdownMenus';
@@ -149,9 +150,15 @@ const LawnCare = () => {
         </>
       )}
       {selectedNav === 'contact' && (
-        <>
-        <p>contact</p>
-        </>
+        <ContactBackground>
+
+          <ContactFormContainer>
+            <h1>Contact Us To Transform Your Landscape</h1>
+          </ContactFormContainer>
+          <ContactInfoContainer>
+
+          </ContactInfoContainer>
+        </ContactBackground>
       )}
     </>
   );
