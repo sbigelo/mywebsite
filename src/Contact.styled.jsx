@@ -47,8 +47,14 @@ export const FirstAndLastName = styled.div`
   padding-left: 1rem;
   display: flex;
 
-   div, input {
+  div,
+  input {
     width: 90%;
+  }
+
+  input {
+    height: 45px;
+    border: 1px solid #c1c1c1;
   }
 `;
 
