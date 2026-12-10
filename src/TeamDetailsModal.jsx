@@ -1,7 +1,16 @@
 import { useRef } from 'react';
-import { ReadMoreButton, CloseButton, OurTeamModalContainer } from './App.styles';
+import {
+  ReadMoreButton,
+  CloseButton,
+  OurTeamModalContainer,
+  OurTeamDialog,
+  OurTeamModalWrapper,
+  OurTeamModalDescription,
+  OurTeamModalName,
+} from './App.styles';
+import EmptyProfile from './EmptyProfile.png'
 
-const TeamDetailsModal = () => {
+const TeamDetailsModal = ({name, title, description}) => {
   const dialogRef = useRef(null);
 
   const openModal = () => {
@@ -22,14 +31,19 @@ const TeamDetailsModal = () => {
     <OurTeamModalContainer>
       <ReadMoreButton onClick={openModal}>Read More</ReadMoreButton>
 
-      <dialog
-        ref={dialogRef}
-        style={{ borderRadius: '8px', padding: '20px', border: '1px solid #ccc' }}
-        onClick={handleBackdropClick}
-      >
+      <OurTeamDialog ref={dialogRef} onClick={handleBackdropClick}>
+        <OurTeamModalWrapper>
+          <div>
+            <img src={EmptyProfile} alt="empty-profile" />
+          </div>
+          <div>
+            <OurTeamModalName>{name}</OurTeamModalName>
+            <h2>{title}</h2>
+            <OurTeamModalDescription>{description}</OurTeamModalDescription>
+          </div>
+        </OurTeamModalWrapper>
         <CloseButton onClick={closeModal}>Close</CloseButton>
-        
-      </dialog>
+      </OurTeamDialog>
     </OurTeamModalContainer>
   );
 };

@@ -1,7 +1,7 @@
 import styled from 'styled-components';
 import HomeLawn from './LawnMowing.jpg';
 import OurStoryLawn from './OurStoryLawn.png';
-import OurTeamBackyard from './OurTeamBackyard.png'
+import OurTeamBackyard from './OurTeamBackyard.png';
 
 export const Container = styled.div`
   width: 100%;
@@ -71,7 +71,6 @@ export const HomeMenu = styled.h1`
     cursor: pointer;
   }
 `;
-
 
 export const ReviewsContainer = styled.div`
   background-color: white;
@@ -241,15 +240,26 @@ export const OurTeamBox = styled.div`
   h2 {
     justify-self: center;
   }
+`;
 
-  p {
-    display: -webkit-box;
-    -webkit-box-orient: vertical;
-    -webkit-line-clamp: 3;
-    overflow: hidden;
-    max-width: 21rem;
-    justify-self: center;
-  }
+export const OurTeamDescription = styled.p`
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
+  max-width: 21rem;
+  justify-self: center;
+`;
+
+export const OurTeamDialog = styled.dialog`
+  max-width: 80%;
+  border-radius: 0.5rem;
+  padding: 20px;
+  border: 1px solid #ccc;
+`;
+
+export const OurTeamModalWrapper = styled.div`
+  display: flex;
 `;
 
 export const EmptyProfileImage = styled.img`
@@ -269,6 +279,14 @@ export const OurTeamContainer = styled.div`
   }
 `;
 
+export const OurTeamModalDescription = styled.p`
+padding: 1rem 2rem;
+`;
+
+export const OurTeamModalName = styled.h1`
+  color: #055440;;
+`;
+
 export const ReadMoreButton = styled.button`
   background: #055440;
   border: none;
@@ -286,4 +304,8 @@ export const ReadMoreButton = styled.button`
 
 export const OurTeamModalContainer = styled.div`
   justify-self: center;
+
+  img {
+    max-width: 20rem;
+  }
 `;

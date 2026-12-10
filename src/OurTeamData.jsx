@@ -4,9 +4,7 @@ export const teamData = [
     title: 'Founder',
     description: `With a passion for the outdoors and a commitment to helping homeowners create beautiful, inviting spaces, our founder established this company with one simple goal: to provide dependable, high-quality lawn care and landscaping services that make a lasting difference.
 
-What began as a love for working outdoors grew into a dedication to transforming ordinary yards into exceptional landscapes. Built on the principles of hard work, integrity, and attention to detail, our company takes pride in treating every property as if it were our own.
-
-Our founder believes that great service goes beyond maintaining a healthy lawn. It's about building lasting relationships, understanding each customer's unique needs, and delivering results that homeowners can be proud of.
+What began as a love for working outdoors grew into a dedication to transforming ordinary yards into exceptional landscapes.
 
 From routine lawn maintenance to complete landscape transformations, that same passion and commitment continue to guide everything we do today. Our mission is to help you create an outdoor space that you and your family can enjoy for years to come.`,
   },
