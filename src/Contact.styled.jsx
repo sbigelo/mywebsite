@@ -23,15 +23,16 @@ export const ContactBackground = styled.div`
 
 export const ContactLeftBox = styled.div`
   width: 50%;
+  padding-left: 2rem;
 
   h1 {
     color: #055440;
+    border-bottom: 1px solid gray;
   }
 
   h2 {
-    border-bottom: 1px solid gray;
-    margin-bottom: 2rem;
-    font-size: 1.4rem;
+    margin: 1rem 0 1rem 1rem;
+    font-size: 1.3rem;
   }
 `;
 
@@ -66,3 +67,21 @@ export const Name = styled.div`
   }
 `;
 
+export const PhoneAndEmail = styled.div`
+  display: flex;
+  padding-left: 1rem;
+`;
+
+export const PhoneAndEmailWrapper = styled.div`
+  width: 90%;
+
+  h3 {
+    margin-bottom: 1rem;
+  }
+
+  input {
+    width: 90%;
+    height: 45px;
+    border: 1px solid #c1c1c1;
+  }
+`;

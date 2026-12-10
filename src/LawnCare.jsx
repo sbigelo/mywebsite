@@ -29,6 +29,8 @@ import {
   ContactRightBox,
   FirstAndLastName,
   Name,
+  PhoneAndEmail,
+  PhoneAndEmailWrapper,
 } from './Contact.styled';
 // import NavButtons from './NavButtons';
 import Reviews from './Reviews';
@@ -178,8 +180,16 @@ const LawnCare = () => {
                     <h3>Last</h3>
                   </Name>
                 </FirstAndLastName>
-                <input name="phone" type="text" defaultValue="" />
-                <input name="email" type="text" defaultValue="" />
+                <PhoneAndEmail>
+                  <PhoneAndEmailWrapper>
+                    <h3>Phone</h3>
+                    <input name="phone" type="text" defaultValue="" />
+                  </PhoneAndEmailWrapper>
+                  <PhoneAndEmailWrapper>
+                    <h3>Email</h3>
+                    <input name="email" type="text" defaultValue="" />
+                  </PhoneAndEmailWrapper>
+                </PhoneAndEmail>
                 <input name="message" type="text" defaultValue="" />
 
                 <button type="submit">Submit</button>
