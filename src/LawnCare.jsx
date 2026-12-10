@@ -73,7 +73,10 @@ const LawnCare = () => {
     dragStart.current = null;
   };
 
-  const handleSubmit = () => {};
+  const handleSubmit = (e) => {
+    e.preventDefault();
+    console.log("Submitted")
+  };
 
   return (
     <>
@@ -196,7 +199,7 @@ const LawnCare = () => {
                   <h3>Let us know how can help</h3>
                   <textarea name="message" type="text" defaultValue=""></textarea>
                 </Message>
-                <SubmitButton type="submit">Submit</SubmitButton>
+                <SubmitButton onSubmit={handleSubmit}>Submit</SubmitButton>
               </form>
             </ContactLeftBox>
             <ContactRightBox>
