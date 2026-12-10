@@ -268,3 +268,22 @@ export const OurTeamContainer = styled.div`
     grid-template-columns: repeat(1, 1fr);
   }
 `;
+
+export const ReadMoreButton = styled.button`
+  background: #055440;
+  border: none;
+  color: white;
+  height: 2rem;
+  border-radius: 2rem;
+  width: 7rem;
+
+  &:hover {
+    cursor: pointer;
+    color: #055440;
+    background: white;
+  }
+`;
+
+export const OurTeamModalContainer = styled.div`
+  justify-self: center;
+`;

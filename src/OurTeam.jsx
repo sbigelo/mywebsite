@@ -1,5 +1,6 @@
 import EmptyProfile from './EmptyProfile.png'
 import { EmptyProfileImage, OurTeamBox } from './App.styles'
+import TeamDetailsModal from './TeamDetailsModal'
 
 const OurTeam = ({ name, title, description }) => {
   return (
@@ -8,6 +9,7 @@ const OurTeam = ({ name, title, description }) => {
       <h1>{name}</h1>
       <h2>{title}</h2>
       <p>{description}</p>
+      <TeamDetailsModal />
     </OurTeamBox>
   );
 };
