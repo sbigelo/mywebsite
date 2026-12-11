@@ -3,6 +3,7 @@ import ContactBackgroundImage from './Images/ContactUsLawn.png';
 
 export const ContactInfoContainer = styled.div`
   display: flex;
+  gap: 7rem;
 `;
 
 export const ContactBackground = styled.div`
@@ -42,6 +43,10 @@ export const ContactRightBox = styled.div`
 
   h1 {
     color: #055440;
+  }
+
+  img {
+    width: 5rem;
   }
 `;
 

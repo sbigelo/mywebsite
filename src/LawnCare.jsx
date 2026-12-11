@@ -43,6 +43,7 @@ import OurStoryStairs from './OurStoryStairs.png';
 import { reviewHeaders } from './ReviewsData';
 import { teamData } from './OurTeamData';
 import OurTeam from './OurTeam';
+import PinDrop from './Images/PinDrop.png'
 
 const LawnCare = () => {
   const [selectedNav, setSelectedNav] = useState('home');
@@ -176,7 +177,7 @@ const LawnCare = () => {
           </ContactBackground>
           <ContactInfoContainer>
             <ContactLeftBox>
-              <h1>Fill This Out and We'll Get The Grass Rolling</h1>
+              <h1>Fill This Out And We'll Roll Out The Grass</h1>
               <form onSubmit={handleSubmit}>
                 <h2>Name</h2>
                 <FirstAndLastName>
@@ -208,6 +209,9 @@ const LawnCare = () => {
             </ContactLeftBox>
             <ContactRightBox>
               <h1>Contact Information</h1>
+              <img src={PinDrop} alt="pin-drop" />
+
+
             </ContactRightBox>
           </ContactInfoContainer>
         </>
