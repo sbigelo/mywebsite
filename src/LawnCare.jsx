@@ -33,6 +33,7 @@ import {
   PhoneAndEmailWrapper,
   Message,
   SubmitButton,
+  ContactBox,
 } from './Contact.styled';
 // import NavButtons from './NavButtons';
 import Reviews from './Reviews';
@@ -44,6 +45,7 @@ import { reviewHeaders } from './ReviewsData';
 import { teamData } from './OurTeamData';
 import OurTeam from './OurTeam';
 import PinDrop from './Images/PinDrop.png'
+import Clock from './Images/Clock.png'
 
 const LawnCare = () => {
   const [selectedNav, setSelectedNav] = useState('home');
@@ -209,9 +211,14 @@ const LawnCare = () => {
             </ContactLeftBox>
             <ContactRightBox>
               <h1>Contact Information</h1>
-              <img src={PinDrop} alt="pin-drop" />
-
-
+              <ContactBox>
+                <img src={PinDrop} alt="pin-drop" />
+                <h2>123 Main Street, Chicago, IL 60654</h2>
+              </ContactBox>
+              <ContactBox>
+                <img src={Clock} alt="clock" />
+                <h2>Mon - Fri: 8AM – 4PM</h2>
+              </ContactBox>
             </ContactRightBox>
           </ContactInfoContainer>
         </>

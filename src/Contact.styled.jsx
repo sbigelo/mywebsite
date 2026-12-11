@@ -44,9 +44,16 @@ export const ContactRightBox = styled.div`
   h1 {
     color: #055440;
   }
+`;
+
+export const ContactBox = styled.div`
+  display: flex;
 
   img {
-    width: 5rem;
+    width: 2rem;
+    height: 2rem;
+    align-self: center;
+    padding-right: 0.5rem;
   }
 `;
 
