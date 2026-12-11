@@ -8,7 +8,7 @@ import {
   OurTeamModalDescription,
   OurTeamModalName,
 } from './App.styles';
-import EmptyProfile from './EmptyProfile.png'
+import EmptyProfile from './Images/EmptyProfile.png'
 
 const TeamDetailsModal = ({name, title, description}) => {
   const dialogRef = useRef(null);

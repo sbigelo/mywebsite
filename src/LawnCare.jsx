@@ -38,9 +38,9 @@ import {
 // import NavButtons from './NavButtons';
 import Reviews from './Reviews';
 import DropdownMenus from './DropdownMenus';
-import LawnLogo from './LawnLogo.png';
+import LawnLogo from './Images/LawnLogo.png';
 import ContactUsModal from './ContactUsModal';
-import OurStoryStairs from './OurStoryStairs.png';
+import OurStoryStairs from './Images/OurStoryStairs.png';
 import { reviewHeaders } from './ReviewsData';
 import { teamData } from './OurTeamData';
 import OurTeam from './OurTeam';

@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Dropdown, DropdownContent } from './DropdownMenu.styled.jsx';
-import CarrotDownIcon from './carrotDownIcon.png';
+import CarrotDownIcon from './Images/carrotDownIcon.png';
 
 const DropdownMenus = ({ setSelectedNav }) => {
   const [isHovered, setIsHovered] = useState(false);

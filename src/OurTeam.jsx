@@ -1,4 +1,4 @@
-import EmptyProfile from './EmptyProfile.png'
+import EmptyProfile from './Images/EmptyProfile.png'
 import { EmptyProfileImage, OurTeamBox, OurTeamDescription } from './App.styles'
 import TeamDetailsModal from './TeamDetailsModal'
 

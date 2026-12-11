@@ -1,7 +1,7 @@
 import styled, { keyframes } from 'styled-components';
-import HomeLawn from './LawnMowing.jpg';
-import OurStoryLawn from './OurStoryLawn.png';
-import OurTeamBackyard from './OurTeamBackyard.png';
+import HomeLawn from './Images/LawnMowing.jpg';
+import OurStoryLawn from './Images/OurStoryLawn.png';
+import OurTeamBackyard from './Images/OurTeamBackyard.png';
 
 const fadeInUp = keyframes`
   from {
