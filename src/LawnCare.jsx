@@ -41,8 +41,8 @@ import DropdownMenus from './DropdownMenus';
 import LawnLogo from './Images/LawnLogo.png';
 import ContactUsModal from './ContactUsModal';
 import OurStoryStairs from './Images/OurStoryStairs.png';
-import { reviewHeaders } from './ReviewsData';
-import { teamData } from './OurTeamData';
+import { reviewHeaders } from './Data/ReviewsData';
+import { teamData } from './Data/OurTeamData';
 import OurTeam from './OurTeam';
 import PinDrop from './Images/PinDrop.png'
 import Clock from './Images/Clock.png'
