@@ -57,6 +57,10 @@ export const ContactBox = styled.div`
   }
 `;
 
+export const GoogleMapIframe = styled.iframe`
+  width: 90%;
+`;
+
 export const FirstAndLastName = styled.div`
   padding-left: 1rem;
   display: flex;

@@ -46,6 +46,8 @@ import { teamData } from './OurTeamData';
 import OurTeam from './OurTeam';
 import PinDrop from './Images/PinDrop.png'
 import Clock from './Images/Clock.png'
+import Phone from './Images/Phone.png'
+import GoogleMap from './GoogleMap'
 
 const LawnCare = () => {
   const [selectedNav, setSelectedNav] = useState('home');
@@ -213,12 +215,17 @@ const LawnCare = () => {
               <h1>Contact Information</h1>
               <ContactBox>
                 <img src={PinDrop} alt="pin-drop" />
-                <h2>123 Main Street, Chicago, IL 60654</h2>
+                <h2>123 Main Street, Chicago, IL 60185</h2>
               </ContactBox>
               <ContactBox>
                 <img src={Clock} alt="clock" />
                 <h2>Mon - Fri: 8AM – 4PM</h2>
               </ContactBox>
+              <ContactBox>
+                <img src={Phone} alt="phone" />
+                <h2>(555) 555-8675</h2>
+              </ContactBox>
+              <GoogleMap />
             </ContactRightBox>
           </ContactInfoContainer>
         </>
