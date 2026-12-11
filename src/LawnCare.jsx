@@ -1,4 +1,4 @@
-import React, { useState, useRef } from 'react';
+import React, { useState, useRef, useEffect } from 'react';
 import {
   Container,
   Title,
@@ -77,6 +77,10 @@ const LawnCare = () => {
     e.preventDefault();
     console.log("Submitted")
   };
+
+    useEffect(() => {
+      window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
+    }, [selectedNav]);
 
   return (
     <>
