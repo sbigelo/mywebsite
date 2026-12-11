@@ -1,5 +1,15 @@
-import styled from 'styled-components';
+import styled, { keyframes } from 'styled-components';
 import ContactBackgroundImage from './Images/ContactUsLawn.png';
+
+const spin = keyframes`
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+`;
 
 export const ContactInfoContainer = styled.div`
   display: flex;
@@ -59,6 +69,34 @@ export const ContactBox = styled.div`
 
 export const GoogleMapIframe = styled.iframe`
   width: 90%;
+  border: 0;
+`;
+
+export const GoogleMapWrapper = styled.div`
+  position: relative;
+  width: 100%;
+  height: 400px;
+  border-radius: 8px;
+  overflow: hidden;
+  background-color: #f5f5f5;
+`;
+
+export const SpinnerWrapper = styled.div`
+  position: absolute;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1;
+`;
+
+export const LoadingSpinner = styled.div`
+  width: 45px;
+  height: 45px;
+  border: 4px solid #d9e5e1;
+  border-top-color: #055440;
+  border-radius: 50%;
+  animation: ${spin} 0.8s linear infinite;
 `;
 
 export const FirstAndLastName = styled.div`
