@@ -30,9 +30,9 @@ export const Bio = styled(Text)`
   margin-top: 22px;
 `;
 
-export const Graphic = styled.svg`
+export const Wireframe = styled.img`
   width: 36%;
-  color: var(--accent);
+  height: auto;
 
   @media (max-width: 720px) {
     width: min(76%, 290px);
