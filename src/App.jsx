@@ -1,7 +1,7 @@
 import React from 'react';
 import { Routes, Route } from 'react-router-dom';
 import LawnCare from './LawnCare';
-import Home from './Home'
+import Home from './Home/index.jsx';
 
 const App = () => {
 
